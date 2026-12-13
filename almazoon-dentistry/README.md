@@ -44,7 +44,7 @@ npm install
 npm run build   # static export to out/
 ```
 
-`basePath: /almazoon-dentistry`, every asset path prefixed, every route `noindex, nofollow`.
+`basePath: /almazoon-dentistry-demo-instinct`, every asset path prefixed, every route `noindex, nofollow`.
 
 ## Credit
 

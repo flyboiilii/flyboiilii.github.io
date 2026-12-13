@@ -44,7 +44,7 @@ npm install
 npm run build   # static export to out/
 ```
 
-`basePath: /al-waha-medical-center`, every model, Draco, Basis, font and image path prefixed, every route `noindex, nofollow`.
+`basePath: /al-waha-medical-center-demo-instinct`, every model, Draco, Basis, font and image path prefixed, every route `noindex, nofollow`.
 
 ## Credit
 
