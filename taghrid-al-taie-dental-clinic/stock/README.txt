@@ -1,2 +1,0 @@
-Hero stock photo: Arda Kaykısız, Pexels photo 19976594, https://www.pexels.com/photo/a-dentist-examining-a-patient-at-a-dental-clinic-19976594/ . Pexels License: https://www.pexels.com/license/ . Used with the caption “Stock photo for illustration, not this clinic.”
-Clinic waiting room stock photo: Pavel Danilyuk, Pexels photo 7108399, https://www.pexels.com/photo/a-clean-dental-clinic-7108399/ . Pexels License: https://www.pexels.com/license/ .
