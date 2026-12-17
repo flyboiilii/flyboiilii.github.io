@@ -25,8 +25,12 @@ body > header nav::-webkit-scrollbar{display:none}
 body > header nav > a{white-space:nowrap; flex:0 0 auto}
 body > header nav{font-size:.82rem; gap:16px}
 @media (max-width:767px){
-  body > header nav > a.btn{display:none}
   body > header nav{padding-inline-end:4px}
+  body > header nav > a{min-height:44px; display:inline-flex; align-items:center}
+  body > header nav > a.btn{display:inline-flex; min-height:44px; padding-block:0; order:-1}
+}
+@media (max-width:1023px){
+  body > header > div > a[class~="lg:hidden"]{display:inline-flex; align-items:center; min-height:44px}
 }
 body > header > div > a[class~="lg:hidden"]{display:none}
 body > header .wordmark{font-size:1.15rem; letter-spacing:-.005em}
@@ -40,3 +44,17 @@ body > header .wordmark{font-size:1.15rem; letter-spacing:-.005em}
 /* The bar is gone on this page: the capsule holds the links at every width. */
 nav[class*="fixed inset-x-0 bottom-0"]{display:none!important}
 .body-pad-sticky{padding-bottom:0!important}
+
+/* before and after: three pairs, labels under each image */
+.case-gallery{grid-template-columns:1fr; gap:1.4rem}
+
+.case-pair{background:transparent; gap:10px; overflow:visible; border-radius:0; align-items:start}
+.pair img{border-radius:14px; display:block}
+.pair-label{display:block; margin-top:7px; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+html[dir="rtl"] .pair-label{letter-spacing:0}
+
+/* desktop: one pair per row, capped so each image stays legible */
+@media(min-width:820px){
+  .case-gallery{grid-template-columns:1fr; max-width:920px}
+  .case-pair{max-width:920px}
+}
