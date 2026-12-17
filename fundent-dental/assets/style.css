@@ -105,3 +105,25 @@ html[dir="rtl"] footer .mark{font-family:var(--arabic);letter-spacing:0;text-tra
 
 .rating{margin:14px 0 0;font-size:.95rem;letter-spacing:.02em;color:var(--ink);font-weight:500}
 html[dir="rtl"] .rating{font-family:var(--arabic)}
+
+/* before-and-after */
+.ba{padding:56px 0 8px}
+.ba-in{max-width:1080px;margin:0 auto;padding:0 20px}
+.ba-head{font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase;opacity:.72;margin:0 0 18px}
+.ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ba-pair{margin:0}
+.ba-shots{display:flex;gap:2px;border-radius:14px;overflow:hidden}
+.ba-shot{position:relative;flex:1 1 50%;min-width:0}
+.ba-shot img{display:block;width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+.ba-tag{position:absolute;inset-block-end:8px;inset-inline-start:8px;font-size:.7rem;letter-spacing:.06em;
+  text-transform:uppercase;background:rgba(0,0,0,.62);color:#fff;padding:3px 8px;border-radius:999px}
+.ba-note{margin:18px 0 0;font-size:.88rem;line-height:1.5;opacity:.7;max-width:60ch}
+@media (max-width:760px){
+  .ba{padding:40px 0 4px}
+  .ba-grid{grid-template-columns:1fr;gap:14px}
+  .ba-in{padding:0 16px}
+}
+
+/* tap targets: language switch and header actions at least 44px tall */
+a.lang,a.lang-switch{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;margin:-8px 0}
+@media (min-width:761px){a.lang,a.lang-switch{min-height:40px;margin:0}}
