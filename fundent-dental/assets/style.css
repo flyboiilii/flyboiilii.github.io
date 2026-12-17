@@ -102,3 +102,6 @@ html[dir="rtl"] footer .mark{font-family:var(--arabic);letter-spacing:0;text-tra
   .hours .t{font-size:1rem}
   .acts .btn{flex:1 1 100%;justify-content:center}
 }
+
+.rating{margin:14px 0 0;font-size:.95rem;letter-spacing:.02em;color:var(--ink);font-weight:500}
+html[dir="rtl"] .rating{font-family:var(--arabic)}
