@@ -1,0 +1,104 @@
+/* FunDent — unofficial preview. A printed notice: one column, type only, no photographs. */
+
+:root{
+  --ink:#17150f;
+  --paper:#f2ede1;
+  --paper-2:#ebe4d3;
+  --rule:#cfc5ac;
+  --stamp:#8a2f2a;
+  --muted:#6b6353;
+  --display:"Bodoni Moda","Didot","Iowan Old Style",Georgia,serif;
+  --body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+  --arabic:"Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--body);font-size:17px;line-height:1.62;
+  background-image:radial-gradient(rgba(23,21,15,.035) 1px,transparent 1px);
+  background-size:22px 22px;
+}
+html[dir="rtl"] body{font-family:var(--arabic);font-size:16.5px;line-height:1.85}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--stamp);outline-offset:3px}
+.skip{position:absolute;top:6px;inset-inline-start:6px;transform:translateY(-220%)}
+.skip:focus{transform:none;background:#fff;padding:8px 12px;border-radius:4px;z-index:9}
+
+.sheet{width:min(100% - 40px,660px);margin:0 auto;padding:0 0 72px}
+
+/* top line */
+.top{
+  display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+  padding:22px 0 18px;border-bottom:2px solid var(--ink);
+}
+.nm{font-family:var(--display);font-size:1.02rem;letter-spacing:.14em;text-transform:uppercase}
+.lang{font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--muted);border-bottom:1px solid var(--rule)}
+html[dir="rtl"] .lang{font-family:var(--arabic);text-transform:none;letter-spacing:0;font-size:13px}
+
+/* the notice */
+.kicker{
+  margin:34px 0 0;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--stamp);
+}
+html[dir="rtl"] .kicker{font-family:var(--arabic);letter-spacing:.06em;font-size:12.5px}
+h1{
+  margin:14px 0 0;font-family:var(--display);font-weight:400;
+  font-size:clamp(2.1rem,7.2vw,3.35rem);line-height:1.06;letter-spacing:-.015em;
+}
+html[dir="rtl"] h1{font-family:var(--arabic);font-weight:600;line-height:1.35;font-size:clamp(1.65rem,5.6vw,2.5rem)}
+.sub{
+  margin:18px 0 0;font-size:clamp(1.02rem,2.6vw,1.16rem);line-height:1.55;color:var(--ink);
+  max-width:34ch;
+}
+.sub b{font-weight:600}
+
+/* hours block */
+.hours{
+  margin:34px 0 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  padding:18px 0;
+}
+.hours .row{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:7px 0}
+.hours .row + .row{border-top:1px dotted var(--rule)}
+.hours .d{font-size:.95rem;letter-spacing:.02em;color:var(--muted)}
+.hours .t bdi{unicode-bidi:isolate}
+.hours .t{font-size:clamp(.98rem,2.6vw,1.1rem);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+html[dir="rtl"] .hours .t{font-family:var(--arabic);font-weight:500}
+.hours .row.closed .d,.hours .row.closed .t{color:var(--stamp)}
+
+/* actions */
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:26px 0 0}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;text-decoration:none;border-radius:2px;
+  padding:14px 22px;font-size:15px;font-weight:600;letter-spacing:.01em;
+  background:var(--ink);color:var(--paper);border:1px solid var(--ink);
+}
+.btn:hover{background:#000}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--paper-2)}
+html[dir="rtl"] .btn{font-family:var(--arabic);font-weight:500}
+
+/* quote */
+blockquote{margin:38px 0 0;padding:0 0 0 18px;border-inline-start:3px solid var(--stamp)}
+html[dir="rtl"] blockquote{padding:0 18px 0 0}
+blockquote p{margin:0;font-size:1.06rem;line-height:1.7}
+blockquote p.ar{font-family:var(--arabic);direction:rtl;text-align:right;font-size:1.08rem;line-height:1.9}
+blockquote cite{display:block;margin-top:12px;font-style:normal;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+html[dir="rtl"] blockquote cite{font-family:var(--arabic);text-transform:none;letter-spacing:0;font-size:13px}
+
+/* address + foot */
+.where{margin:38px 0 0;border-top:1px solid var(--rule);padding-top:18px;font-size:.98rem;line-height:1.7}
+.where .k{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+html[dir="rtl"] .where .k{font-family:var(--arabic);letter-spacing:.04em;font-size:12px}
+footer{margin:44px 0 0;border-top:2px solid var(--ink);padding-top:16px;font-size:12.4px;line-height:1.65;color:var(--muted)}
+footer p{margin:0 0 7px}
+footer .mark{font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);font-size:.95rem;margin-bottom:10px}
+html[dir="rtl"] footer .mark{font-family:var(--arabic);letter-spacing:0;text-transform:none}
+
+@media (max-width:520px){
+  .sheet{width:calc(100% - 32px)}
+  body{font-size:16.5px}
+  .top{padding:18px 0 14px}
+  .hours .row{flex-wrap:wrap;gap:2px}
+  .hours .t{font-size:1rem}
+  .acts .btn{flex:1 1 100%;justify-content:center}
+}
