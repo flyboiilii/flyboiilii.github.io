@@ -1,0 +1,42 @@
+/* Savvy: its own shell. A floating capsule header that carries the links, and no bottom bar. */
+body > header{
+  position:sticky; top:10px; z-index:60;
+  margin:10px clamp(10px,2.4vw,26px) 0;
+  background:rgba(244,240,233,.9);
+  -webkit-backdrop-filter:saturate(150%) blur(14px);
+  backdrop-filter:saturate(150%) blur(14px);
+  border:1px solid var(--line);
+  border-radius:24px;
+  box-shadow:0 20px 44px -34px rgba(31,28,26,.65);
+}
+body > header > div{
+  max-width:none; height:auto; min-height:58px;
+  padding:10px clamp(12px,2vw,22px);
+  flex-wrap:wrap; row-gap:10px; column-gap:16px;
+}
+body > header nav{
+  display:flex; flex:1 0 100%; order:3;
+  align-items:center; gap:18px;
+  overflow-x:auto; overscroll-behavior-x:contain;
+  scrollbar-width:none; -webkit-overflow-scrolling:touch;
+  padding-block:2px;
+}
+body > header nav::-webkit-scrollbar{display:none}
+body > header nav > a{white-space:nowrap; flex:0 0 auto}
+body > header nav{font-size:.82rem; gap:16px}
+@media (max-width:767px){
+  body > header nav > a.btn{display:none}
+  body > header nav{padding-inline-end:4px}
+}
+body > header > div > a[class~="lg:hidden"]{display:none}
+body > header .wordmark{font-size:1.15rem; letter-spacing:-.005em}
+
+@media (min-width:768px){
+  body > header{border-radius:999px}
+  body > header > div{min-height:56px; flex-wrap:nowrap}
+  body > header nav{flex:0 1 auto; order:0; margin-inline-start:auto; overflow:visible}
+}
+
+/* The bar is gone on this page: the capsule holds the links at every width. */
+nav[class*="fixed inset-x-0 bottom-0"]{display:none!important}
+.body-pad-sticky{padding-bottom:0!important}
