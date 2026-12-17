@@ -1,0 +1,91 @@
+/* Reef Dental Clinic — unofficial preview. A split page: a rail that holds the week, and a column that answers. */
+
+:root{
+  --ink:#0c2427;
+  --paper:#fbfcfa;
+  --rail:#0c2427;
+  --accent:#0f6d6a;
+  --line:#d7e2de;
+  --muted:#5d7370;
+  --display:"Space Grotesk","Helvetica Neue",Arial,sans-serif;
+  --body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+  --arabic:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.62}
+html[dir="rtl"] body{font-family:var(--arabic);font-size:16.5px;line-height:1.85}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;top:6px;inset-inline-start:6px;transform:translateY(-220%)}
+.skip:focus{transform:none;background:#fff;padding:8px 12px;border-radius:6px;z-index:9}
+
+.frame{display:grid;grid-template-columns:290px minmax(0,1fr);min-height:100vh}
+
+/* rail */
+.rail{
+  background:var(--rail);color:#eef4f1;padding:26px 24px 22px;
+  display:flex;flex-direction:column;gap:26px;
+  position:sticky;top:0;align-self:start;height:100vh;
+}
+.brand{font-family:var(--display);font-size:1.15rem;letter-spacing:.02em}
+.brand small{display:block;font-family:var(--arabic);font-size:.9rem;font-weight:400;opacity:.62;margin-top:4px;letter-spacing:0}
+.rail .cap{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;opacity:.55;margin:0 0 10px}
+html[dir="rtl"] .rail .cap{font-family:var(--arabic);letter-spacing:.05em;font-size:11.5px}
+.week{list-style:none;margin:0;padding:0}
+.week li{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid rgba(238,244,241,.14)}
+.week li:last-child{border-bottom:1px solid rgba(238,244,241,.14)}
+.week .d{font-size:.86rem;opacity:.72}
+.week .t bdi{unicode-bidi:isolate}
+.week .t{font-size:.9rem;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+html[dir="rtl"] .week .t{font-family:var(--arabic);font-weight:400}
+.week li.closed .d,.week li.closed .t{color:#f0a99a;opacity:1}
+.rail .foot{margin-top:auto;display:grid;gap:14px}
+.rail .num{font-family:var(--display);font-size:1.02rem;text-decoration:none;border-bottom:1px solid rgba(238,244,241,.3);padding-bottom:3px;direction:ltr;unicode-bidi:isolate;justify-self:start}
+.rail .lang{font-size:12px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;opacity:.7;justify-self:start}
+html[dir="rtl"] .rail .lang{font-family:var(--body);text-transform:none;letter-spacing:0}
+
+/* column */
+.col{padding:clamp(28px,5vw,64px) clamp(22px,5vw,64px) 48px;max-width:760px}
+.kicker{margin:0;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600}
+html[dir="rtl"] .kicker{font-family:var(--arabic);letter-spacing:.05em;font-size:12px}
+h1{margin:12px 0 0;font-family:var(--display);font-weight:600;font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.02;letter-spacing:-.03em}
+html[dir="rtl"] h1{font-family:var(--arabic);font-weight:600;letter-spacing:0;line-height:1.25;font-size:clamp(1.9rem,5.4vw,2.7rem)}
+.name-ar{margin:8px 0 0;font-family:var(--arabic);font-size:1.06rem;color:var(--muted);direction:ltr}
+html[dir="rtl"] .name-ar{font-family:var(--display);direction:ltr;font-size:1rem}
+.lead{margin:20px 0 0;font-size:clamp(1.06rem,2.6vw,1.2rem);line-height:1.6;max-width:44ch}
+
+/* the two entries */
+.entries{margin:clamp(28px,4vw,44px) 0 0;display:grid;gap:0;border-top:1px solid var(--line)}
+.entry{display:grid;grid-template-columns:52px minmax(0,1fr);gap:6px 18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.entry .n{font-family:var(--display);font-size:.86rem;color:var(--accent);letter-spacing:.06em;padding-top:4px}
+.entry h2{margin:0;font-family:var(--display);font-weight:600;font-size:1.16rem;letter-spacing:-.01em}
+html[dir="rtl"] .entry h2{font-family:var(--arabic);font-weight:600;font-size:1.12rem;letter-spacing:0}
+.entry p{margin:8px 0 0;grid-column:2;color:#223a3b}
+html[dir="rtl"] .entry p{grid-column:2}
+
+/* quote */
+blockquote{margin:clamp(30px,4vw,44px) 0 0;padding:22px 24px;background:#eef4f1;border-inline-start:3px solid var(--accent)}
+blockquote p{margin:0;font-family:var(--arabic);direction:rtl;text-align:right;font-size:1.06rem;line-height:1.9}
+blockquote cite{display:block;margin-top:12px;font-style:normal;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);direction:rtl;text-align:right;font-family:var(--arabic);letter-spacing:0}
+
+/* where */
+.where{margin:clamp(30px,4vw,44px) 0 0;display:grid;gap:14px}
+.where div{display:grid;gap:3px}
+.where .k{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+html[dir="rtl"] .where .k{font-family:var(--arabic);letter-spacing:.04em;font-size:11.5px}
+.where a{text-decoration:none;border-bottom:1px solid var(--line)}
+
+footer{padding:26px clamp(22px,5vw,64px) 40px;border-top:1px solid var(--line);font-size:12.4px;line-height:1.65;color:var(--muted);max-width:820px}
+footer p{margin:0 0 7px}
+footer .mark{font-family:var(--display);color:var(--ink);font-size:.95rem;letter-spacing:.02em;margin-bottom:10px}
+html[dir="rtl"] footer .mark{font-family:var(--arabic)}
+
+@media (max-width:820px){
+  .frame{grid-template-columns:1fr}
+  .rail{position:static;height:auto;gap:18px;padding:22px 20px}
+  .rail .foot{margin-top:4px;grid-auto-flow:column;justify-content:space-between;align-items:center}
+  .col{padding:26px 20px 36px}
+  footer{padding:22px 20px 34px}
+  .entry{grid-template-columns:40px minmax(0,1fr)}
+}
