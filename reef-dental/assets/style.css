@@ -89,3 +89,6 @@ html[dir="rtl"] footer .mark{font-family:var(--arabic)}
   footer{padding:22px 20px 34px}
   .entry{grid-template-columns:40px minmax(0,1fr)}
 }
+
+.rating{margin:14px 0 0;font-size:.9rem;color:#eef4f1;opacity:.9}
+html[dir="rtl"] .rating{font-family:var(--arabic)}
