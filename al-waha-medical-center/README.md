@@ -1,51 +1,71 @@
-# Al Waha Medical Center — dental clinic preview
+# Al Waha Medical Center, Al Sharq Street, Sharjah: unofficial website preview
 
-A bilingual preview site (English at `/`, Arabic at `/ar`) for the dental clinic at Al Waha Medical Center, Al Sharq, Sharjah. Made so the clinic can look at a website before deciding whether it wants one. It is not the clinic's official site, it is not indexed, and nothing on it is a claim the clinic has not already published.
+A bilingual preview (English at `/`, Arabic at `/ar/`) for Al Waha Medical Center, Street no 40,
+Al Sharq Street, Sharjah. Made for the clinic to review. It is not the clinic's official site and
+it is not indexed (`noindex, nofollow, nocache` on both routes, and `robots.txt` disallows everything).
 
-The name says Medical Center, but the listing's primary category is Dentist, the building signage reads AL WAHA MEDICAL CENTRE / LADY DENTIST / DENTAL with separate DENTAL and ORTHODONTIC window signs, and the reviews are dental reviews. So this is a dental page, not a page for the whole medical centre, and it makes no claim about the general-medicine side.
+Built and checked on 17 December 2026.
 
-## Facts and sources (all checked 13 December 2026)
+## Facts and sources
 
-| Fact on the site | Value used | Source |
+| Fact on the page | Value used | Source |
 | --- | --- | --- |
-| Trading name | Al Waha Medical Center | Google Business listing |
-| Arabic name | مركز الواحة الطبي | Building signage photographed on the listing |
-| Address | Street 40, Al Sharq St, opposite Baby Park Center, Al Majarra, Sharjah | Google Business listing |
-| Coordinates | 25.3677944, 55.3951738 | Google Business listing |
-| Phone and WhatsApp | +971 6 565 4542 | Google listing and the sign; `wa.me/97165654542` resolves to WhatsApp for that number |
-| Hours | Sun, Mon, Tue, Sat 9:00 AM–1:00 PM and 4:30–9:00 PM; Wed 9:00 AM–1:00 PM and 4:00–9:00 PM; Thu 9:00 AM–1:30 PM and 4:30–9:00 PM | Google listing hours panel |
-| Google rating | 4.8 from 375 reviews | Google listing |
-| Motto in the hero | "Providing beautiful smiles and better health at any age" | The clinic's About text, as quoted by two directory listings |
-| Instagram | instagram.com/alwahamcsharjah | Clinic profile |
+| Trading name (English) | Al Waha Medical Center | The clinic's own sign (AL WAHA MEDICAL CENTRE, WMC) and its Google listing |
+| Trading name (Arabic) | مركز الواحة الطبي | The same sign and the lettering on its door |
+| Address | Street no 40, Al Sharq Street, opposite Baby Park Center, Sharjah | Google listing address field, read 17 Dec 2026 |
+| Landmark note | The listing's own note names a trading company, الصفقة الرابحة للتجارة, not the clinic | The listing, read 17 Dec 2026. Shown as a note, because a visitor looking for a clinic name will not find it |
+| Phone | 06 565 4542 (+971 6 565 4542) | The listing's phone field and the clinic's own sign (TEL/FAX 06-5654542) |
+| WhatsApp | **No button on this page.** `wa.me/97165654542` returns a plain number with no business profile name, checked 17 Dec 2026, so the number is unconfirmed rather than absent. The page is phone-first: the number is printed plainly, as a call link and as text | As above |
+| Hours | Sat, Sun, Mon, Tue 9:00-13:00 and 16:30-21:00; Wed 9:00-13:00 and 16:00-21:00; Thu 9:00-13:30 and 16:30-21:00; **Friday omitted** | The listing's hours panel, read from its per-day entries on 17 Dec 2026. Friday's entry reads 4:30 AM to 9:30 PM, which cannot be right, so no Friday time is printed anywhere on the page |
+| Rating | 4.8 from 376 reviews | Google listing, 17 Dec 2026 |
+| Review topics | Prices 20, service 16, extraction 8, the dentist 7 | The listing's own review-topic chips, read 17 Dec 2026 |
+| Badges | Woman-owned business; the sign adds LADY DENTIST under the clinic's name | The listing's badge, and the clinic's own sign |
+| Web presence | **None.** The listing's website field is `m.me`, a Facebook Messenger chat link. No site, no menu, no roster published anywhere we could find | Listing read 17 Dec 2026, plus name searches in English and Arabic |
+| Photographs | The reception desk, the waiting area, the doorway into the treatment room, the desk from behind, the door lettering and the building at night | The clinic's own photographs on its public Google listing, downloaded 17 Dec 2026 |
 
-Google Maps place: https://www.google.com/maps/search/?api=1&query=Al+Waha+Medical+Center&query_place_id=ChIJvZZKdyRaXz4RiG0xVALD4RU
+Google Maps place: https://www.google.com/maps/search/?api=1&query=Al+Waha+Medical+Center+Sharjah
 
-### Friday hours are deliberately not published
+### Review quote
 
-The listing gives Friday as 4:30 AM – 9:30 PM, which is almost certainly a typo for 4:30 PM. Rather than publish a time that is probably wrong, the hours section shows the other six days and says plainly that Friday is not listed and that the clinic should be asked.
+Mahmoud Ashour, two months ago, on the clinic's Google listing, quoted as written in Arabic:
+"عياده جيده واهتمام كامل ومتابعه مستمره". Chosen because it is typical: the reviews are about
+attention and follow-up far more often than about a result. The loudest review on the page, a
+month-old account of a four-year-old's broken tooth, was passed over for that reason. The English
+route carries a rendering labelled as a translation.
+
+### The admission on the page
+
+The page says, in its own body and once, that the only link on the clinic's listing is a Messenger
+chat and there is no site behind it, so this is a preview rather than the clinic's site. That is
+the same class of statement as the other previews: what the listing does not publish.
+
+There is no sentence anywhere about the clinic's WhatsApp status. No business name on wa.me means
+unconfirmed, not absent, and a claim like that would be both unverifiable and a criticism printed
+on the clinic's own demo page.
 
 ### Deliberately left out
 
-- **Treatments.** The clinic publishes no service list of its own (its Instagram bio is cut off by Instagram itself, and the service lists that exist are directories' categorisation). The page therefore carries no treatments section; the four 3D sections are general dental education, labelled as such.
-- **Doctors.** No roster is published by the clinic. Names in directories and reviews are not a clinic roster, so there is no doctors section.
-- **Prices, warranties, cases, founding date, insurance.** None published, none invented.
-- **The medical (non-dental) side.** Nothing current confirms it, so the page does not describe it.
+- **Friday hours.** See above: the listing's value cannot be right, so the page omits the day and
+  says why in one line.
+- **A treatment menu, prices and a doctor roster.** None are published. The four topics on the page
+  are the listing's own review-topic chips, in its order, and the page says so.
+- **Parking and insurance.** Not published anywhere verifiable.
 
-## Illustrations and photography
+## Layout and build
 
-- The hero photograph is licensed stock (CC BY 2.0, Wikimedia Commons), captioned on the page as a stock photo and not this clinic. The clinic's own two signage photographs are not used, because they are the clinic's images and this preview is not the clinic's site.
-- The before/after pairs are generated illustrations, captioned as illustrations and not this clinic's cases.
-- The 3D explainers use the template's own models.
+`build.py` writes both routes from one source; it takes the base path and the output directory:
 
-## Build
+    python3 build.py "/al-waha-medical-center" ~/work/build-alwaha
 
-```bash
-npm install
-npm run build   # static export to out/
-```
+The order follows what this clinic's own listing leads with: the split shift, because two shifts a
+day is the thing a visitor most needs to know and it is unusual. Palette is measured from the
+clinic's photographs: the royal blue of the sign, the leaf green of the tooth in its mark, the sand
+walls and grey marble of the reception. Display type is a light sans, so the page does not read
+like the serif previews, and the section order matches neither of the other previews.
 
-`basePath: /al-waha-medical-center-demo-instinct`, every model, Draco, Basis, font and image path prefixed, every route `noindex, nofollow`.
+Photographs in `photos/` are the clinic's own, cropped and upscaled from the listing. `ba/` holds
+the shared before-and-after illustration set; the page says in both languages that those are
+illustrations, not this clinic's patients, and that they show a different kind of change from the
+work this clinic's reviews describe.
 
-## Credit
-
-Site by Hady Ashraf — https://flyboiilii-ai.github.io/
+Fonts are self-hosted in `fonts/`.
