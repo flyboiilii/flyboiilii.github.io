@@ -276,3 +276,5 @@ html.js.is-loading:not(.is-done) .loader{animation:loaderLift .7s cubic-bezier(.
   .btn--sm{padding:9px 13px;font-size:.8rem}
   .wm{min-inline-size:0}
 }
+
+.nw{white-space:nowrap}
