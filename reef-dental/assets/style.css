@@ -101,7 +101,7 @@ html[dir="rtl"] .rating{font-family:var(--arabic)}
 .ba-pair{margin:0}
 .ba-shots{display:flex;gap:2px;border-radius:14px;overflow:hidden}
 .ba-shot{position:relative;flex:1 1 50%;min-width:0}
-.ba-shot img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.ba-shot img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .ba-tag{position:absolute;inset-block-end:8px;inset-inline-start:8px;font-size:.7rem;letter-spacing:.06em;
   text-transform:uppercase;background:rgba(0,0,0,.62);color:#fff;padding:3px 8px;border-radius:999px}
 .ba-note{margin:18px 0 0;font-size:.88rem;line-height:1.5;opacity:.7;max-width:60ch}
@@ -114,3 +114,22 @@ html[dir="rtl"] .rating{font-family:var(--arabic)}
 /* tap targets: language switch and header actions at least 44px tall */
 a.lang,a.lang-switch{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;margin:-8px 0}
 @media (min-width:761px){a.lang,a.lang-switch{min-height:40px;margin:0}}
+
+/* caption under a restored pair */
+.ba-cap{margin:10px 0 0;font-family:var(--display);font-size:1.05rem;letter-spacing:.01em}
+html[dir="rtl"] .ba-cap{font-family:var(--arabic);font-size:1rem}
+
+/* three-dimensional poster */
+.p3d{margin:34px 0 0;border-top:1px solid var(--line);padding-top:22px}
+.p3d-head{margin:0;font-family:var(--display);font-weight:500;font-size:clamp(1.3rem,3.6vw,1.6rem);line-height:1.25}
+html[dir="rtl"] .p3d-head{font-family:var(--arabic);font-weight:600;line-height:1.5}
+.p3d-lead{margin:10px 0 0;font-size:.96rem;line-height:1.7;color:var(--muted);max-width:54ch}
+html[dir="rtl"] .p3d-lead{font-family:var(--arabic);line-height:1.9}
+.p3d-fig{margin:18px 0 0}
+.p3d-fig img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+.p3d-fig figcaption{margin-top:9px;font-size:12.4px;color:var(--muted)}
+html[dir="rtl"] .p3d-fig figcaption{font-family:var(--arabic)}
+
+/* map */
+.map{margin:18px 0 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.map iframe{display:block;width:100%;height:clamp(220px,44vh,320px);border:0}
