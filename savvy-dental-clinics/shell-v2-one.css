@@ -58,3 +58,10 @@ html[dir="rtl"] .pair-label{letter-spacing:0}
   .case-gallery{grid-template-columns:1fr; max-width:920px}
   .case-pair{max-width:920px}
 }
+
+/* One 3D poster on this page: the aligner sequence. The other three treatment
+   sequences are server-rendered by the Next export and re-rendered on hydration,
+   so they are kept out of view here rather than cut from the markup. */
+.seq-static[data-sequence="implant"],
+.seq-static[data-sequence="veneer"],
+.seq-static[data-sequence="fullmouth"] { display: none !important; }
