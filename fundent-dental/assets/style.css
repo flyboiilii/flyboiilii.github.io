@@ -127,6 +127,18 @@ html[dir="rtl"] .rating{font-family:var(--arabic)}
 /* tap targets: language switch and header actions at least 44px tall */
 a.lang,a.lang-switch{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;margin:-8px 0}
 @media (min-width:761px){a.lang,a.lang-switch{min-height:40px;margin:0}}
+
+/* three-dimensional poster */
+.p3d{margin:40px 0 0;border-top:1px solid var(--rule);padding-top:22px}
+.p3d-head{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(1.35rem,4vw,1.7rem);line-height:1.25}
+html[dir="rtl"] .p3d-head{font-family:var(--arabic);font-weight:600;font-size:1.25rem;line-height:1.5}
+.p3d-lead{margin:10px 0 0;font-size:.96rem;line-height:1.7;color:var(--muted);max-width:52ch}
+html[dir="rtl"] .p3d-lead{font-family:var(--arabic);line-height:1.9}
+.p3d-fig{margin:18px 0 0}
+.p3d-fig img{display:block;width:100%;height:auto;border:1px solid var(--rule);background:var(--paper-2);border-radius:10px}
+.p3d-fig figcaption{margin-top:9px;font-size:12px;letter-spacing:.05em;color:var(--muted)}
+html[dir="rtl"] .p3d-fig figcaption{font-family:var(--arabic);letter-spacing:0;font-size:12.5px}
+
 /* map */
 .map{margin:16px 0 0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--paper-2)}
 .map iframe{display:block;width:100%;height:clamp(220px,44vh,320px);border:0}
