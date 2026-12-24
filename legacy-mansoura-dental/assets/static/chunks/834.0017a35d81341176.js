@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,a,e)=>{e.d(a,{An:()=>t,Wm:()=>n,qh:()=>s});let n="/legacy-mansoura-dental".replace(/\/$/,""),l="/shared".replace(/\/$/,""),t=c=>l?"".concat(l).concat(c):"".concat(n).concat(c),s=c=>t("/models3/".concat(c,".glb"))}}]);
