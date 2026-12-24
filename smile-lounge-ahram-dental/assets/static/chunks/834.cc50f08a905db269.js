@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,e,a)=>{a.d(e,{An:()=>t,Wm:()=>l,qh:()=>o});let l="/smile-lounge-ahram-dental".replace(/\/$/,""),n="/shared".replace(/\/$/,""),t=c=>n?"".concat(n).concat(c):"".concat(l).concat(c),o=c=>t("/".concat("aligner"===c?"models":"models3","/").concat(c,".glb"))}}]);
