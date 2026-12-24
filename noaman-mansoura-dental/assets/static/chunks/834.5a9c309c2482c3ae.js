@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(a,c,e)=>{e.d(c,{An:()=>o,Wm:()=>n,qh:()=>t});let n="/noaman-mansoura-dental".replace(/\/$/,""),l="/shared".replace(/\/$/,""),o=a=>l?"".concat(l).concat(a):"".concat(n).concat(a),t=a=>o("/".concat("aligner"===a?"models":"models3","/").concat(a,".glb"))}}]);
