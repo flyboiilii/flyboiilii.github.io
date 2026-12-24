@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,a,e)=>{e.d(a,{An:()=>t,Wm:()=>l,qh:()=>s});let l="/janat-khalil-dental".replace(/\/$/,""),n="/shared".replace(/\/$/,""),t=c=>n?"".concat(n).concat(c):"".concat(l).concat(c),s=c=>t("/models3/".concat(c,".glb"))}}]);
