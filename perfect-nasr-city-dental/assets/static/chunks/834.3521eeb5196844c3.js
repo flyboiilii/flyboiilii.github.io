@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,e,a)=>{a.d(e,{An:()=>l,Wm:()=>n,qh:()=>s});let n="/perfect-nasr-city-dental".replace(/\/$/,""),t="/shared".replace(/\/$/,""),l=c=>t?"".concat(t).concat(c):"".concat(n).concat(c),s=c=>l("/".concat("aligner"===c?"models":"models3","/").concat(c,".glb"))}}]);
