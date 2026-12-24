@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,a,e)=>{e.d(a,{An:()=>l,Wm:()=>n,qh:()=>o});let n="/rona-midhnab-dental".replace(/\/$/,""),t="/shared".replace(/\/$/,""),l=c=>t?"".concat(t).concat(c):"".concat(n).concat(c),o=c=>l("/models3/".concat(c,".glb"))}}]);
