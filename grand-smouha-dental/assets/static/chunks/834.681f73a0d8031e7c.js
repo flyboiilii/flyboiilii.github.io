@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,a,e)=>{e.d(a,{An:()=>l,Wm:()=>n,qh:()=>s});let n="/grand-smouha-dental".replace(/\/$/,""),t="/shared".replace(/\/$/,""),l=c=>t?"".concat(t).concat(c):"".concat(n).concat(c),s=c=>l("/models3/".concat(c,".glb"))}}]);
