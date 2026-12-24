@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(e,c,a)=>{a.d(c,{An:()=>t,Wm:()=>n,qh:()=>s});let n="/eleven-alexandria-dental".replace(/\/$/,""),l="/shared".replace(/\/$/,""),t=e=>l?"".concat(l).concat(e):"".concat(n).concat(e),s=e=>t("/models3/".concat(e,".glb"))}}]);
