@@ -8,3 +8,10 @@
 .ch-reel-sparks i { position: absolute; left: var(--x); top: var(--y); width: var(--s); height: var(--s); background: linear-gradient(135deg, #fff3c4, #e9b949 45%, #b8862b); box-shadow: 0 0 6px rgba(245, 200, 90, .9); opacity: 0; animation: ch-reel-spark 1.5s cubic-bezier(.15,.7,.35,1) forwards; animation-delay: var(--d); }
 @keyframes ch-reel-spark { 0% { opacity: 0; transform: translate(0,0) rotate(0) scale(.4); } 10% { opacity: 1; transform: translate(calc(var(--dx) * .12), calc(var(--dy) * .12)) rotate(40deg) scale(1.15); } 70% { opacity: .9; } 100% { opacity: 0; transform: translate(var(--dx), calc(var(--dy) + 70px)) rotate(var(--r)) scale(.5); } }
 @media (prefers-reduced-motion: reduce) { .ch-reel-sparks { display: none; } }
+
+/* 25 Dec: keep the hero photo inside its frame while it drifts on scroll */
+html.is-loaded .hero-poster img{transform:translate3d(0,clamp(-3.6%,var(--py,0px),3.6%),0) scale(1.08)}
+@media (prefers-reduced-motion:reduce){html.is-loaded .hero-poster img{transform:none}}
+
+/* 25 Dec: on phones the bottom bar no longer hides the last line of the page */
+@media (max-width:767px){.body-pad-sticky{padding-bottom:0}.body-pad-sticky ~ footer{padding-bottom:66px}}
