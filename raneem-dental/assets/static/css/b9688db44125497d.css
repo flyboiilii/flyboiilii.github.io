@@ -6,3 +6,6 @@
 /* 25 Dec: keep the hero photo inside its frame while it drifts on scroll */
 html.is-loaded .hero-poster img{transform:translate3d(0,clamp(-3.6%,var(--py,0px),3.6%),0) scale(1.08)}
 @media (prefers-reduced-motion:reduce){html.is-loaded .hero-poster img{transform:none}}
+
+/* 25 Dec: on phones the bottom bar no longer hides the last line of the page */
+@media (max-width:767px){.body-pad-sticky{padding-bottom:0}.body-pad-sticky ~ footer{padding-bottom:66px}}
