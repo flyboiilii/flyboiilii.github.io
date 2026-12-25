@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,e,a)=>{a.d(e,{An:()=>s,Wm:()=>n,qh:()=>o});let n="/messila-dental".replace(/\/$/,""),t=c=>"".concat(n).concat(c),l="/shared".replace(/\/$/,""),s=c=>l?"".concat(l).concat(c):t(c),o=c=>l?"".concat(l,"/guide3/").concat(c,".glb"):t("/models3/".concat(c,".glb"))}}]);
