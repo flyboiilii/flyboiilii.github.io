@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,a,e)=>{e.d(a,{An:()=>l,Wm:()=>t,qh:()=>s});let t="/luxury-tanta-dental".replace(/\/$/,""),n="/shared".replace(/\/$/,""),l=c=>n?"".concat(n).concat(c):"".concat(t).concat(c),s=c=>l("/models3/".concat(c,".glb"))}}]);
