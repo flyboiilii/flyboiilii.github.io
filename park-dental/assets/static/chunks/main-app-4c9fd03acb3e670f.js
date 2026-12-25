@@ -15,7 +15,7 @@
       rows.forEach(function (li) {
         var b = li.querySelector("b"); if (!b) return; var to = parseInt(b.textContent, 10); if (!to) return;
         var n = li.querySelectorAll("em").length, ms = Math.max(500, n * 18 + 350), t0 = performance.now();
-        (function tick(t) { var p = Math.min(1, (t - t0) / ms), e = 1 - Math.pow(1 - p, 3); b.textContent = String(Math.round(e * to)); if (p < 1) requestAnimationFrame(tick); else b.textContent = String(to); })(t0);
+        (function tick(t) { var p = Math.max(0, Math.min(1, (t - t0) / ms)), e = 1 - Math.pow(1 - p, 3); b.textContent = String(Math.round(e * to)); if (p < 1) requestAnimationFrame(tick); else b.textContent = String(to); })(t0);
       });
     }, { threshold: .3 });
     io.observe(beds);
