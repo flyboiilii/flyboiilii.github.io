@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[852],{4852:(c,e,a)=>{a.d(e,{An:()=>o,Wm:()=>n,qh:()=>s});let n="/mr-laser-khoud-dental".replace(/\/$/,""),t=c=>"".concat(n).concat(c),l="/shared".replace(/\/$/,""),o=c=>l?"".concat(l).concat(c):t(c),s=c=>l?"".concat(l,"/guide4/").concat(c,".glb"):t("/models3/".concat(c,".glb"))}}]);
