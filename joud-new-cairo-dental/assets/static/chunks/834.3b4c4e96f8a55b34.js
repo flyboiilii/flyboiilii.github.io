@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,e,a)=>{a.d(e,{An:()=>l,Wm:()=>n,qh:()=>o});let n="/joud-new-cairo-dental".replace(/\/$/,""),t="/shared".replace(/\/$/,""),l=c=>t?"".concat(t).concat(c):"".concat(n).concat(c),o=c=>l("/models3/".concat(c,".glb"))}}]);
