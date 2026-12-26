@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[852],{4852:(c,a,e)=>{e.d(a,{An:()=>o,Wm:()=>t,qh:()=>s});let t="/raya-amerat-dental".replace(/\/$/,""),n=c=>"".concat(t).concat(c),l="/shared".replace(/\/$/,""),o=c=>l?"".concat(l).concat(c):n(c),s=c=>l?"".concat(l,"/guide4/").concat(c,".glb"):n("/models3/".concat(c,".glb"))}}]);
