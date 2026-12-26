@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,e,a)=>{a.d(e,{An:()=>o,Wm:()=>l,qh:()=>s});let l="/bella-seef-dental".replace(/\/$/,""),n=c=>"".concat(l).concat(c),t="/shared".replace(/\/$/,""),o=c=>t?"".concat(t).concat(c):n(c),s=c=>t?"".concat(t,"/guide4/").concat(c,".glb"):n("/models3/".concat(c,".glb"))}}]);
