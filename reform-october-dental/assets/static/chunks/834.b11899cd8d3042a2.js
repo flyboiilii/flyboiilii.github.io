@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,e,a)=>{a.d(e,{An:()=>l,Wm:()=>t,qh:()=>r});let t="/reform-october-dental".replace(/\/$/,""),n=c=>"".concat(t).concat(c),o="/shared".replace(/\/$/,""),l=c=>o?"".concat(o).concat(c):n(c),r=c=>o?"".concat(o,"/guide3/").concat(c,".glb"):n("/models3/".concat(c,".glb"))}}]);
