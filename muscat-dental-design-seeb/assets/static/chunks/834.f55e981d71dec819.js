@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,e,a)=>{a.d(e,{An:()=>l,Wm:()=>n,qh:()=>o});let n="/muscat-dental-design-seeb".replace(/\/$/,""),t=c=>"".concat(n).concat(c),s="/shared".replace(/\/$/,""),l=c=>s?"".concat(s).concat(c):t(c),o=c=>s?"".concat(s,"/guide4/").concat(c,".glb"):t("/models3/".concat(c,".glb"))}}]);
