@@ -2,3 +2,6 @@
 /* zahrat-al-ain-amerat-dental: closed line on its own row on phones. 6ada903's rule never applies: it is in 9456992e3a545522.css, and ed28e519d48cf715.css loads after it and wins. This one is stronger, so it works in either file (tested 320 to 430, EN + AR, open, late evening, closed day) */
 @media (max-width:480px){html .za-hero .za-row{flex-wrap:wrap;margin-inline:-10px;white-space:nowrap}}
 @media (max-width:359px){html .za-hero .za-row{margin-top:-.5rem}html .za-hero .za-row>:last-child{margin-top:-.6rem}}
+
+/* 26 Dec Audit 2: words clear of the picture on iPads */
+@media (min-width:900px) and (max-aspect-ratio:1/1){html .za-hero{--H:78vw}html .za-hero .za-row{max-width:34vw}}
