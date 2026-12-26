@@ -3,3 +3,4 @@
 
 /* no 3D: the lamps' glow fades fully */
 .bt-wall svg{overflow:visible}
+/* new 3D guide */[data-sequence-host]{background:0 0!important}[data-sequence-host]>img{mix-blend-mode:normal!important;object-fit:contain!important;object-position:50% 50%!important}@media(max-width:600px){[data-sequence=veneer] [data-sequence-host]{-webkit-mask-image:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000);mask-image:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000)}}@media(max-width:1023px){.seq-live:not([data-look=stage],[data-look=columns]) .seq-step[data-active=true] .seq-step-text{min-height:var(--step-text,3.1em)}}

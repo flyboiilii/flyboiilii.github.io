@@ -3,3 +3,4 @@
 @media(min-width:1000px){html[dir="rtl"] .bz-t h1{line-height:.78;margin-bottom:.58em}}
 /* 26 Dec Audit 2 fix: big Arabic name clear of the tallest block */
 @media(max-width:599px) and (min-height:701px) and (max-height:735px){html[dir="rtl"] .bz-t h1{font-size:28vw}}
+/* new 3D guide */[data-sequence-host]{background:0 0!important}[data-sequence-host]>img{mix-blend-mode:normal!important;object-fit:contain!important;object-position:50% 50%!important}@media(max-width:600px){[data-sequence=veneer] [data-sequence-host]{-webkit-mask-image:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000);mask-image:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000)}}@media(max-width:1023px){.seq-live:not([data-look=stage],[data-look=columns]) .seq-step[data-active=true] .seq-step-text{min-height:var(--step-text,3.1em)}}
