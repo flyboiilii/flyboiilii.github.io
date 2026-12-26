@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,a,e)=>{e.d(a,{An:()=>s,Wm:()=>n,qh:()=>o});let n="/happiness-nizwa-dental".replace(/\/$/,""),t=c=>"".concat(n).concat(c),l="/shared".replace(/\/$/,""),s=c=>l?"".concat(l).concat(c):t(c),o=c=>l?"".concat(l,"/guide4/").concat(c,".glb"):t("/models3/".concat(c,".glb"))}}]);
