@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,a,e)=>{e.d(a,{An:()=>l,Wm:()=>t,qh:()=>o});let t="/first-class-amerat".replace(/\/$/,""),n=c=>"".concat(t).concat(c),s="/shared".replace(/\/$/,""),l=c=>s?"".concat(s).concat(c):n(c),o=c=>s?"".concat(s,"/guide4/").concat(c,".glb"):n("/models3/".concat(c,".glb"))}}]);
