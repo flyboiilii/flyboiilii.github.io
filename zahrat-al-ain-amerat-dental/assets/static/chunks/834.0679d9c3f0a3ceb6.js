@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(a,c,e)=>{e.d(c,{An:()=>o,Wm:()=>t,qh:()=>s});let t="/zahrat-al-ain-amerat-dental".replace(/\/$/,""),n=a=>"".concat(t).concat(a),l="/shared".replace(/\/$/,""),o=a=>l?"".concat(l).concat(a):n(a),s=a=>l?"".concat(l,"/guide4/").concat(a,".glb"):n("/models3/".concat(a,".glb"))}}]);
