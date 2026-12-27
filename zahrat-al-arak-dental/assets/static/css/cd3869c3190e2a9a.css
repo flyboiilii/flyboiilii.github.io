@@ -8,3 +8,12 @@ html.is-loaded .hero-poster img{transform:translate3d(0,clamp(-3.6%,var(--py,0px
 /* 25 Dec: on phones the bottom bar no longer hides the last line of the page */
 @media (max-width:767px){.body-pad-sticky{padding-bottom:0}.body-pad-sticky ~ footer{padding-bottom:66px}}
 /* new 3D guide */[data-sequence-host]{background:0 0!important}[data-sequence-host]>img{mix-blend-mode:normal!important;object-fit:contain!important;object-position:50% 50%!important}@media(max-width:600px){[data-sequence=veneer] [data-sequence-host]{-webkit-mask-image:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000);mask-image:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000)}}@media(max-width:1023px){.seq-live:not([data-look=stage],[data-look=columns]) .seq-step[data-active=true] .seq-step-text{min-height:var(--step-text,3.1em)}}
+
+/* 27 Dec, Hady yes, phone-bar 1 */
+nav.fixed.bottom-0.grid-cols-3{grid-template-columns:repeat(3,auto)}nav.fixed.bottom-0.grid-cols-3>a{white-space:nowrap}@media(max-width:374px){nav.fixed.bottom-0.grid-cols-3>a{font-size:.8125rem;gap:.375rem}}
+
+/* 27 Dec, Hady yes, phone-bar 2 */
+.sticky-wa{color:#ffffff}
+
+/* 27 Dec, Hady yes, cut-buttons */
+@media(max-width:767px){:is([data-hero],main section[class$="-hero"]:first-of-type,main section[class*="-hero "]:first-of-type) .btn[href^="tel:"]{display:none!important}}

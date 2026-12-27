@@ -2,3 +2,5 @@
 /* 25 Dec: on phones the bottom bar no longer hides the last line of the page */
 @media (max-width:767px){.body-pad-sticky{padding-bottom:0}.body-pad-sticky ~ footer{padding-bottom:66px}}
 @media(min-width:768px){html[dir="rtl"] .rz-name h1{margin-bottom:.14em}}
+/* 27 Dec, Hady yes, phone-bar 1 */
+nav.fixed.bottom-0.grid-cols-3{grid-template-columns:repeat(3,auto)}nav.fixed.bottom-0.grid-cols-3>a{white-space:nowrap}@media(max-width:374px){nav.fixed.bottom-0.grid-cols-3>a{font-size:.8125rem;gap:.375rem}}
