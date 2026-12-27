@@ -4,3 +4,6 @@
 
 /* 26 Dec Audit 2B: 3D teeth whole on phones */
 @media(max-width:1023px){.seq-live[data-look=columns][data-sequence=veneer] .seq-stage{height:58vw;max-height:100%;align-self:center}}
+
+/* 27 Dec, Hady yes, cut-buttons */
+@media(max-width:767px){:is([data-hero],main section[class$="-hero"]:first-of-type,main section[class*="-hero "]:first-of-type) .btn:is([href^="tel:"],[href*="wa.me"]){display:none!important}}
