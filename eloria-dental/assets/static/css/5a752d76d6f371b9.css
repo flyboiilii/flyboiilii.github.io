@@ -14,3 +14,6 @@ nav.fixed.bottom-0.grid-cols-3{grid-template-columns:repeat(3,auto)}nav.fixed.bo
 
 /* 27 Dec, Hady yes, cut-buttons */
 @media(max-width:767px){:is([data-hero],main section[class$="-hero"]:first-of-type,main section[class*="-hero "]:first-of-type) .btn[href^="tel:"]{display:none!important}}
+
+/* 27 Dec, Hady yes, Audit 2B: small iPhone WhatsApp button */
+@media(max-width:389px){main section:first-of-type .btn[href*="wa.me"]{display:none!important}}
