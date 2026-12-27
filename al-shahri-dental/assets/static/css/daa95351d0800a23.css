@@ -9,3 +9,9 @@ html.is-loaded .hero-poster img{transform:translate3d(0,clamp(-3.6%,var(--py,0px
 
 /* 25 Dec: on phones the bottom bar no longer hides the last line of the page */
 @media (max-width:767px){.body-pad-sticky{padding-bottom:0}.body-pad-sticky ~ footer{padding-bottom:66px}}
+
+/* 27 Dec, Hady yes, phone-bar 1 */
+nav.fixed.bottom-0.grid-cols-3{grid-template-columns:repeat(3,auto)}nav.fixed.bottom-0.grid-cols-3>a{white-space:nowrap}@media(max-width:374px){nav.fixed.bottom-0.grid-cols-3>a{font-size:.8125rem;gap:.375rem}}
+
+/* 27 Dec, Hady yes, phone-bar 2 */
+.sticky-wa{color:#0d1d18}
