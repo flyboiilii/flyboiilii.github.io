@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,a,e)=>{e.d(a,{An:()=>l,Wm:()=>n,qh:()=>s});let n="/mohamed-sami-shorouk-dental".replace(/\/$/,""),o=c=>"".concat(n).concat(c),t="/shared".replace(/\/$/,""),l=c=>t?"".concat(t).concat(c):o(c),s=c=>t?"".concat(t,"/guide4/").concat(c,".glb"):o("/models3/".concat(c,".glb"))}}]);
