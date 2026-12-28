@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,e,a)=>{a.d(e,{An:()=>l,Wm:()=>t,qh:()=>d});let t="/mohammed-eid-port-said-dental".replace(/\/$/,""),n=c=>"".concat(t).concat(c),o="/shared".replace(/\/$/,""),l=c=>o?"".concat(o).concat(c):n(c),d=c=>o?"".concat(o,"/guide4/").concat(c,".glb"):n("/models3/".concat(c,".glb"))}}]);
