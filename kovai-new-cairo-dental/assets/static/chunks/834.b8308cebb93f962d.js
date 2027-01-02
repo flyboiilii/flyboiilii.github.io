@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[834],{6834:(c,a,e)=>{e.d(a,{An:()=>l,Wm:()=>n,qh:()=>s});let n="/kovai-new-cairo-dental".replace(/\/$/,""),t=c=>"".concat(n).concat(c),o="/shared".replace(/\/$/,""),l=c=>o?"".concat(o).concat(c):t(c),s=c=>o?"".concat(o,"/guide4/").concat(c,".glb"):t("/models3/".concat(c,".glb"))}}]);
