@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[852],{4852:(c,a,e)=>{e.d(a,{An:()=>o,Wm:()=>t,qh:()=>s});let t="/altarek-ismailia-dental".replace(/\/$/,""),l=c=>"".concat(t).concat(c),n="/shared".replace(/\/$/,""),o=c=>n?"".concat(n).concat(c):l(c),s=c=>n?"".concat(n,"/guide4/").concat(c,".glb"):l("/models3/".concat(c,".glb"))}}]);
