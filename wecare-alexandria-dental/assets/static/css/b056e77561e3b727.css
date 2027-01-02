@@ -5,3 +5,6 @@
 @media(min-width:1101px) and (max-width:1920px){html[dir="ltr"] .wc-t{transform:translateY(-22px)}}
 @media(min-width:600px) and (max-width:767px) and (max-height:499px) and (min-aspect-ratio:14/10){html .wc-t .wc-two{gap:7px}html .wc-t .wc-two :is(.btn,.wc-push){padding-inline:.7rem;font-size:.98rem}}
 [dir="rtl"] .wc-two .btn{font-weight:700}
+
+/* Audit 2: on ultra-wide screens the Arabic headline stays clear of the bottle */
+@media(min-width:2561px) and (min-aspect-ratio:21/10){html[dir="rtl"] .wc-t .wc-big{font-size:min(4.4vw,12svh,7.6rem)}}
